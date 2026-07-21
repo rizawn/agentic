@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "jarvis-server",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "jarvis/server"],
+      "port": 4000
+    },
+    {
+      "name": "jarvis-client",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "jarvis/client"],
+      "port": 3000
+    }
+  ]
+}
