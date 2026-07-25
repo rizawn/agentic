@@ -1,0 +1,13 @@
+# Automatically generated .gitignore
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+node_modules/
+dist/
+build/
+*.zip
+*.rar
+.DS_Store
+Thumbs.db
